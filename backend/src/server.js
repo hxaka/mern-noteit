@@ -9,7 +9,7 @@ import ratelimiter from "./middleware/rateLimiter.js";
 dotenv.config();
 
 const app = express();
-const PORT = process.env.PORT || 5001;
+const PORT = process.env.PORT ;
 
 
 // Middleware
@@ -23,7 +23,7 @@ app.use(ratelimiter);
 
 // Our simple custom middleware
 app.use((req, res, next) => {
-    console.log(`Request method is ${req.method} & Request URL is ${req.url}`);
+    //console.log(`Request method is ${req.method} & Request URL is ${req.url}`);
     next();
 })
 
